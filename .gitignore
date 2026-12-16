@@ -1,0 +1,6 @@
+# personal: Plex token, ImgBB key, your paths
+config.json
+poster_cache.json
+presence.log
+Plex (original).lnk
+__pycache__/
