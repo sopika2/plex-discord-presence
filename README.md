@@ -23,7 +23,11 @@ Windows only. Needs the Discord desktop app and the Plex desktop app.
 
 1. Install [Python 3](https://www.python.org/downloads/) (tick
    "Add python.exe to PATH" in the installer).
-2. Download this folder and double-click **`setup.bat`**. It will:
+2. Download the zip from the
+   [latest release](https://github.com/sopika2/plex-discord-presence/releases/latest),
+   unzip it anywhere you'll keep it, and double-click **`setup.bat`**. If
+   Windows shows "Windows protected your PC", click **More info → Run
+   anyway**. Setup will:
    - install the two Python packages it needs,
    - open your browser to sign in to Plex (normal Plex login, no token
      copying),
